@@ -18,6 +18,22 @@
 
 <h2 align="center">Higly polished self-hosted Local Media Manager and RSS generator for The Daily Wire</h2>
 
+> [!TIP]
+> ### WireLoft has grown up into VODLoft 🎉
+>
+> Everything WireLoft does now lives on in **[VODLoft](https://github.com/samuelvisser/vodloft)** ([vodloft.com](https://vodloft.com)),
+> and does it better. VODLoft started as WireLoft and keeps all of it: your The Daily Wire shows, movies and premium
+> content through your own subscription, smart handling of live episodes, and RSS feeds that stream episodes without
+> downloading them first. On top of that, it brings YouTube and well over a thousand other sites, user accounts for
+> your household, quality upgrades, more flexible download and retention rules, and a lot of polish throughout.
+>
+> Nothing is left behind: VODLoft can **import your existing WireLoft installation**, library and settings included,
+> so nothing is downloaded twice. See [Importing from WireLoft](https://github.com/samuelvisser/vodloft/wiki/Existing-Files-and-Imports#importing-from-wireloft)
+> to make the move.
+>
+> All new work happens in VODLoft, so that is where WireLoft's story continues. Thank you for using WireLoft, and see
+> you over there!
+
 
 <p align="center">
   <picture>
